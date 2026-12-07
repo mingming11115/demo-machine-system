@@ -1,0 +1,10 @@
+{
+  "name": "demo-machine-system",
+  "private": true,
+  "version": "1.0.0",
+  "description": "DEMO机台管理系统（FastAPI + SQLite/MySQL + Vue3）",
+  "scripts": {
+    "build": "cd frontend && npm ci && npm run build && cd .. && rm -rf dist && cp -r frontend/dist dist",
+    "start": "python3 -m uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --app-dir backend"
+  }
+}

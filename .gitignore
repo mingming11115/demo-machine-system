@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# 数据库（本地生成）
+*.db
+*.sqlite3
+
+# Node / 前端
+node_modules/
+dist/
+*.local
+
+# 日志与临时文件
+*.log
+/tmp/
+
+# IDE
+.idea/
+.vscode/
